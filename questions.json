@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "it": "È vietato superare in curva?",
+    "ru": "Запрещено ли обгонять на повороте?",
+    "correct": "vero"
+  },
+  {
+    "id": 2,
+    "it": "Il casco è obbligatorio per il motociclista?",
+    "ru": "Шлем обязателен для мотоциклиста?",
+    "correct": "vero"
+  }
+]
